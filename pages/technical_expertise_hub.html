@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Expertise Hub - Penchala Vishal</title>
+    <meta name="description" content="Interactive skills showcase with categorized competencies in AI, Cybersecurity, and Development">
+    <meta property="og:title" content="Technical Expertise Hub - Penchala Vishal">
+    <meta property="og:description" content="Explore my technical competencies through interactive demonstrations and real-world applications">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fvishalpor7887back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="bg-background text-text-primary overflow-x-hidden">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-surface/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="hero_landing_zone.html" class="text-xl font-bold text-accent">
+                        <span class="text-text-primary">Penchala</span> Vishal
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="hero_landing_zone.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Home</a>
+                        <a href="personal_brand_story.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">About</a>
+                        <a href="technical_expertise_hub.html" class="text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Skills</a>
+                        <a href="project_portfolio_gallery.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Projects</a>
+                        <a href="professional_journey_timeline.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Experience</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-text-secondary hover:text-accent p-2 rounded-md transition-colors duration-300">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-background/95 backdrop-blur-md border-t border-surface/20">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="hero_landing_zone.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">Home</a>
+                <a href="personal_brand_story.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">About</a>
+                <a href="technical_expertise_hub.html" class="text-accent block px-3 py-2 rounded-md text-base font-medium">Skills</a>
+                <a href="project_portfolio_gallery.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">Projects</a>
+                <a href="professional_journey_timeline.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">Experience</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 bg-primary/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-8" data-aos="fade-up" data-aos-duration="1000">
+                <div class="space-y-4">
+                    <h1 class="text-4xl md:text-6xl font-bold font-poppins">
+                        <span class="text-text-primary">Technical</span>
+                        <span class="text-gradient bg-gradient-to-r from-accent to-cyan-400 bg-clip-text text-transparent"> Expertise</span>
+                    </h1>
+                    <p class="text-xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
+                        Bridging AI innovation with cybersecurity excellence through hands-on experience and continuous learning
+                    </p>
+                </div>
+                
+                <!-- Skill Category Filter -->
+                <div class="flex flex-wrap justify-center gap-4 pt-8" data-aos="fade-up" data-aos-delay="200">
+                    <button class="skill-filter active px-6 py-3 bg-accent text-white rounded-xl font-semibold transition-all duration-300 transform hover:scale-105" data-category="all">
+                        All Skills
+                    </button>
+                    <button class="skill-filter px-6 py-3 bg-surface/20 backdrop-blur-md border border-surface/30 text-text-primary rounded-xl font-semibold transition-all duration-300 transform hover:scale-105" data-category="ai">
+                        AI & Machine Learning
+                    </button>
+                    <button class="skill-filter px-6 py-3 bg-surface/20 backdrop-blur-md border border-surface/30 text-text-primary rounded-xl font-semibold transition-all duration-300 transform hover:scale-105" data-category="cybersecurity">
+                        Cybersecurity
+                    </button>
+                    <button class="skill-filter px-6 py-3 bg-surface/20 backdrop-blur-md border border-surface/30 text-text-primary rounded-xl font-semibold transition-all duration-300 transform hover:scale-105" data-category="development">
+                        Development
+                    </button>
+                    <button class="skill-filter px-6 py-3 bg-surface/20 backdrop-blur-md border border-surface/30 text-text-primary rounded-xl font-semibold transition-all duration-300 transform hover:scale-105" data-category="tools">
+                        Tools & Platforms
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Grid -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- AI & Machine Learning Skills -->
+                <div class="skill-card ai" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card group hover:bg-surface/30 transition-all duration-500 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/10">
+                        <div class="space-y-6">
+                            <!-- Category Header -->
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold text-text-primary">AI & Machine Learning</h3>
+                            </div>
+                            
+                            <!-- Skills List -->
+                            <div class="space-y-4">
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Python & TensorFlow</span>
+                                        <span class="text-accent font-semibold">90%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="90"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Built neural networks for image classification and NLP tasks with 95% accuracy
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Deep Learning</span>
+                                        <span class="text-accent font-semibold">85%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="85"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Implemented CNNs and RNNs for computer vision and sequence prediction
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Data Science</span>
+                                        <span class="text-accent font-semibold">88%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="88"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Statistical analysis and predictive modeling using pandas, scikit-learn
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Certification Badge -->
+                            <div class="pt-4 border-t border-surface/20">
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://images.unsplash.com/photo-1686228674694-e337fd2ca654" 
+                                         alt="Google AI certification badge" 
+                                         class="w-6 h-6 rounded-full"
+                                         onerror="this.src='https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                    <span class="text-text-secondary text-sm">Google AI Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity Skills -->
+                <div class="skill-card cybersecurity" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card group hover:bg-surface/30 transition-all duration-500 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/10">
+                        <div class="space-y-6">
+                            <!-- Category Header -->
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold text-text-primary">Cybersecurity</h3>
+                            </div>
+                            
+                            <!-- Skills List -->
+                            <div class="space-y-4">
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Network Security</span>
+                                        <span class="text-accent font-semibold">82%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="82"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Firewall configuration, intrusion detection, and network vulnerability assessment
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Penetration Testing</span>
+                                        <span class="text-accent font-semibold">78%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="78"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Ethical hacking methodologies using Kali Linux and Metasploit framework
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Cryptography</span>
+                                        <span class="text-accent font-semibold">80%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="80"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Implementation of encryption algorithms and secure communication protocols
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Certification Badge -->
+                            <div class="pt-4 border-t border-surface/20">
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://images.unsplash.com/photo-1622709105872-51e37e03ddf2" 
+                                         alt="Cybersecurity certification badge" 
+                                         class="w-6 h-6 rounded-full"
+                                         onerror="this.src='https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                                    <span class="text-text-secondary text-sm">Security+ Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Development Skills -->
+                <div class="skill-card development" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card group hover:bg-surface/30 transition-all duration-500 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/10">
+                        <div class="space-y-6">
+                            <!-- Category Header -->
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold text-text-primary">Development</h3>
+                            </div>
+                            
+                            <!-- Skills List -->
+                            <div class="space-y-4">
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Full-Stack Development</span>
+                                        <span class="text-accent font-semibold">87%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="87"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        React, Node.js, Express, and MongoDB for scalable web applications
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Python Programming</span>
+                                        <span class="text-accent font-semibold">92%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="92"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Advanced Python for AI/ML, automation, and backend development
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Database Management</span>
+                                        <span class="text-accent font-semibold">84%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="84"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        SQL, NoSQL databases, and data modeling for complex applications
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Certification Badge -->
+                            <div class="pt-4 border-t border-surface/20">
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://images.unsplash.com/photo-1586061957167-0d7673cd5edd" 
+                                         alt="Full-stack development certification badge" 
+                                         class="w-6 h-6 rounded-full"
+                                         onerror="this.src='https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                                    <span class="text-text-secondary text-sm">Full-Stack Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-card tools" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card group hover:bg-surface/30 transition-all duration-500 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/10">
+                        <div class="space-y-6">
+                            <!-- Category Header -->
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold text-text-primary">Tools & Platforms</h3>
+                            </div>
+                            
+                            <!-- Skills List -->
+                            <div class="space-y-4">
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Cloud Platforms</span>
+                                        <span class="text-accent font-semibold">79%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="79"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        AWS, Google Cloud Platform for scalable AI model deployment
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">DevOps & CI/CD</span>
+                                        <span class="text-accent font-semibold">75%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="75"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Docker, Kubernetes, Jenkins for automated deployment pipelines
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Version Control</span>
+                                        <span class="text-accent font-semibold">91%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="91"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Git, GitHub for collaborative development and code management
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Certification Badge -->
+                            <div class="pt-4 border-t border-surface/20">
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://images.unsplash.com/photo-1517660524834-cc8af226319e" 
+                                         alt="AWS cloud certification badge" 
+                                         class="w-6 h-6 rounded-full"
+                                         onerror="this.src='https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                    <span class="text-text-secondary text-sm">AWS Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Skills -->
+                <div class="skill-card development ai" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card group hover:bg-surface/30 transition-all duration-500 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/10">
+                        <div class="space-y-6">
+                            <!-- Category Header -->
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold text-text-primary">Emerging Technologies</h3>
+                            </div>
+                            
+                            <!-- Skills List -->
+                            <div class="space-y-4">
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Computer Vision</span>
+                                        <span class="text-accent font-semibold">83%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="83"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        OpenCV, YOLO for object detection and image processing applications
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Natural Language Processing</span>
+                                        <span class="text-accent font-semibold">81%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="81"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        NLTK, spaCy, transformers for text analysis and chatbot development
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Blockchain Security</span>
+                                        <span class="text-accent font-semibold">72%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="72"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Smart contract auditing and decentralized application security
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Certification Badge -->
+                            <div class="pt-4 border-t border-surface/20">
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://images.unsplash.com/photo-1653299269669-a3386d39888a" 
+                                         alt="Emerging technologies certification badge" 
+                                         class="w-6 h-6 rounded-full"
+                                         onerror="this.src='https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                    <span class="text-text-secondary text-sm">Innovation Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-card development" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card group hover:bg-surface/30 transition-all duration-500 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-accent/10">
+                        <div class="space-y-6">
+                            <!-- Category Header -->
+                            <div class="flex items-center space-x-3">
+                                <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center group-hover:bg-accent/30 transition-colors duration-300">
+                                    <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-semibold text-text-primary">Professional Skills</h3>
+                            </div>
+                            
+                            <!-- Skills List -->
+                            <div class="space-y-4">
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Problem Solving</span>
+                                        <span class="text-accent font-semibold">94%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="94"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Analytical thinking and systematic approach to complex technical challenges
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Team Collaboration</span>
+                                        <span class="text-accent font-semibold">89%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="89"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Agile methodologies and cross-functional team leadership experience
+                                    </p>
+                                </div>
+                                
+                                <div class="skill-item">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-text-primary font-medium">Continuous Learning</span>
+                                        <span class="text-accent font-semibold">96%</span>
+                                    </div>
+                                    <div class="skill-bar-container">
+                                        <div class="skill-bar" data-progress="96"></div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-2 skill-description opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                        Staying current with emerging technologies and industry best practices
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- Certification Badge -->
+                            <div class="pt-4 border-t border-surface/20">
+                                <div class="flex items-center space-x-2">
+                                    <img src="https://images.unsplash.com/photo-1653299269669-a3386d39888a" 
+                                         alt="Professional development certification badge" 
+                                         class="w-6 h-6 rounded-full"
+                                         onerror="this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;">
+                                    <span class="text-text-secondary text-sm">Leadership Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Competency Radar Chart -->
+    <section class="py-20 bg-primary/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-8" data-aos="fade-up">
+                <div class="space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-bold font-poppins text-text-primary">
+                        Competency <span class="text-gradient bg-gradient-to-r from-accent to-cyan-400 bg-clip-text text-transparent">Overview</span>
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                        A comprehensive view of my technical capabilities across different domains
+                    </p>
+                </div>
+                
+                <!-- Radar Chart Container -->
+                <div class="flex justify-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative w-96 h-96 bg-surface/10 rounded-full border border-surface/20 backdrop-blur-md">
+                        <!-- SVG Radar Chart -->
+                        <svg class="w-full h-full" viewBox="0 0 400 400">
+                            <!-- Grid Lines -->
+                            <g class="opacity-30">
+                                <circle cx="200" cy="200" r="60" fill="none" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                                <circle cx="200" cy="200" r="120" fill="none" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                                <circle cx="200" cy="200" r="180" fill="none" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                                
+                                <!-- Axis Lines -->
+                                <line x1="200" y1="20" x2="200" y2="380" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                                <line x1="20" y1="200" x2="380" y2="200" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                                <line x1="73" y1="73" x2="327" y2="327" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                                <line x1="327" y1="73" x2="73" y2="327" stroke="currentColor" stroke-width="1" class="text-surface"/>
+                            </g>
+                            
+                            <!-- Data Polygon -->
+                            <polygon id="competency-polygon" 
+                                     points="200,38 338,127 338,273 200,362 62,273 62,127" 
+                                     fill="rgba(59, 130, 246, 0.2)" 
+                                     stroke="#3b82f6" 
+                                     stroke-width="2"/>
+                            
+                            <!-- Data Points -->
+                            <circle cx="200" cy="38" r="4" fill="#22d3ee" class="animate-pulse"/>
+                            <circle cx="338" cy="127" r="4" fill="#22d3ee" class="animate-pulse" style="animation-delay: 0.2s"/>
+                            <circle cx="338" cy="273" r="4" fill="#22d3ee" class="animate-pulse" style="animation-delay: 0.4s"/>
+                            <circle cx="200" cy="362" r="4" fill="#22d3ee" class="animate-pulse" style="animation-delay: 0.6s"/>
+                            <circle cx="62" cy="273" r="4" fill="#22d3ee" class="animate-pulse" style="animation-delay: 0.8s"/>
+                            <circle cx="62" cy="127" r="4" fill="#22d3ee" class="animate-pulse" style="animation-delay: 1s"/>
+                        </svg>
+                        
+                        <!-- Labels -->
+                        <div class="absolute inset-0 pointer-events-none">
+                            <div class="absolute top-2 left-1/2 transform -translate-x-1/2 text-accent font-semibold text-sm">AI/ML</div>
+                            <div class="absolute top-1/4 right-2 text-accent font-semibold text-sm">Security</div>
+                            <div class="absolute bottom-1/4 right-2 text-accent font-semibold text-sm">Development</div>
+                            <div class="absolute bottom-2 left-1/2 transform -translate-x-1/2 text-accent font-semibold text-sm">Tools</div>
+                            <div class="absolute bottom-1/4 left-2 text-accent font-semibold text-sm">Soft Skills</div>
+                            <div class="absolute top-1/4 left-2 text-accent font-semibold text-sm">Innovation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="space-y-8" data-aos="fade-up">
+                <div class="space-y-4">
+                    <h2 class="text-3xl md:text-4xl font-bold font-poppins text-text-primary">
+                        Ready to <span class="text-gradient bg-gradient-to-r from-accent to-cyan-400 bg-clip-text text-transparent">Collaborate?</span>
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                        Let's discuss how my technical expertise can contribute to your next innovative project
+                    </p>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+                    <a href="project_portfolio_gallery.html" class="group relative px-8 py-4 bg-accent hover:bg-accent-600 text-white font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-accent/25">
+                        <span class="relative z-10">View My Projects</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-accent to-cyan-400 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </a>
+                    
+                    <a href="professional_journey_timeline.html" class="group relative px-8 py-4 bg-surface/20 backdrop-blur-md border border-surface/30 text-text-primary font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-surface/25">
+                        <span class="relative z-10">View Experience</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-surface/30 to-primary/30 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Skill filter functionality
+        const filterButtons = document.querySelectorAll('.skill-filter');
+        const skillCards = document.querySelectorAll('.skill-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const category = button.getAttribute('data-category');
+                
+                // Update active button
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active', 'bg-accent', 'text-white');
+                    btn.classList.add('bg-surface/20', 'text-text-primary');
+                });
+                button.classList.add('active', 'bg-accent', 'text-white');
+                button.classList.remove('bg-surface/20', 'text-text-primary');
+                
+                // Filter skill cards
+                skillCards.forEach(card => {
+                    if (category === 'all' || card.classList.contains(category)) {
+                        card.style.display = 'block';
+                        card.style.opacity = '0';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                        }, 100);
+                    } else {
+                        card.style.opacity = '0';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Skill bar animation with GSAP and ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Animate skill bars on scroll
+        gsap.utils.toArray('.skill-bar').forEach(bar => {
+            const progress = bar.getAttribute('data-progress');
+            
+            gsap.fromTo(bar, {
+                width: '0%',
+                opacity: 0
+            }, {
+                width: progress + '%',
+                opacity: 1,
+                duration: 1.5,
+                ease: 'power2.out',
+                scrollTrigger: {
+                    trigger: bar,
+                    start: 'top 80%',
+                    end: 'bottom 20%',
+                    toggleActions: 'play none none reverse'
+                }
+            });
+        });
+
+        // Animate radar chart polygon
+        gsap.fromTo('#competency-polygon', {
+            scale: 0,
+            opacity: 0
+        }, {
+            scale: 1,
+            opacity: 1,
+            duration: 2,
+            ease: 'elastic.out(1, 0.5)',
+            scrollTrigger: {
+                trigger: '#competency-polygon',
+                start: 'top 80%',
+                end: 'bottom 20%',
+                toggleActions: 'play none none reverse'
+            }
+        });
+
+        // Add scroll-based navbar background
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-background/95');
+            } else {
+                navbar.classList.remove('bg-background/95');
+            }
+        });
+
+        // Add custom CSS for skill bars
+        const style = document.createElement('style');
+        style.textContent = `
+            .skill-bar-container {
+                width: 100%;
+                height: 8px;
+                background-color: rgba(51, 65, 85, 0.3);
+                border-radius: 4px;
+                overflow: hidden;
+                position: relative;
+            }
+            
+            .skill-bar {
+                height: 100%;
+                background: linear-gradient(90deg, #3b82f6, #22d3ee);
+                border-radius: 4px;
+                position: relative;
+                box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+                transition: all 0.3s ease;
+            }
+            
+            .skill-bar::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+                animation: shimmer 2s infinite;
+            }
+            
+            @keyframes shimmer {
+                0% { transform: translateX(-100%); }
+                100% { transform: translateX(100%); }
+            }
+            
+            .skill-card:hover .skill-bar {
+                box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+                transform: scaleY(1.2);
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #0f172a; /* slate-900 - Deep foundation for sustained focus */
+  --color-secondary: #1e293b; /* slate-800 - Subtle content separation */
+  --color-accent: #3b82f6; /* blue-500 - Professional blue for key actions */
+  
+  /* Background Colors */
+  --color-background: #020617; /* slate-950 - True depth for extended viewing */
+  --color-surface: #334155; /* slate-600 - Gentle elevation for cards */
+  
+  /* Text Colors */
+  --color-text-primary: #f8fafc; /* slate-50 - High contrast for clear communication */
+  --color-text-secondary: #94a3b8; /* slate-400 - Readable hierarchy without strain */
+  
+  /* Status Colors */
+  --color-success: #10b981; /* emerald-500 - Positive confirmation */
+  --color-warning: #f59e0b; /* amber-500 - Clear attention without alarm */
+  --color-error: #ef4444; /* red-500 - Helpful guidance without panic */
+  
+  /* Additional Shades */
+  --color-primary-100: #f1f5f9; /* slate-100 */
+  --color-primary-200: #e2e8f0; /* slate-200 */
+  --color-primary-300: #cbd5e1; /* slate-300 */
+  --color-primary-400: #94a3b8; /* slate-400 */
+  --color-primary-500: #64748b; /* slate-500 */
+  --color-primary-600: #475569; /* slate-600 */
+  --color-primary-700: #334155; /* slate-700 */
+  --color-primary-800: #1e293b; /* slate-800 */
+  
+  --color-accent-100: #dbeafe; /* blue-100 */
+  --color-accent-200: #bfdbfe; /* blue-200 */
+  --color-accent-300: #93c5fd; /* blue-300 */
+  --color-accent-400: #60a5fa; /* blue-400 */
+  --color-accent-600: #2563eb; /* blue-600 */
+  --color-accent-700: #1d4ed8; /* blue-700 */
+  --color-accent-800: #1e40af; /* blue-800 */
+  --color-accent-900: #1e3a8a; /* blue-900 */
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 ease-out hover:bg-accent-600 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-opacity-50;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-text-primary px-6 py-3 rounded-lg font-semibold transition-all duration-300 ease-out hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-surface focus:ring-opacity-50;
+  }
+  
+  .card {
+    @apply bg-primary border border-surface rounded-lg p-6 shadow-sm transition-all duration-300 ease-out hover:shadow-md;
+  }
+  
+  .input-field {
+    @apply bg-primary border border-surface rounded-lg px-4 py-3 text-text-primary placeholder-text-secondary focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-300 ease-out;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent to-accent-400 bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+  
+  .shadow-soft-lg {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+  
+  .transition-smooth {
+    transition: all 300ms ease-out;
+  }
+}

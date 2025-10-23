@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Portfolio Gallery - Penchala Vishal</title>
+    <meta name="description" content="Explore detailed case studies showcasing AI innovation with cybersecurity excellence - Live demos and technical deep-dives">
+    <meta property="og:title" content="Project Portfolio Gallery - Penchala Vishal">
+    <meta property="og:description" content="Detailed case studies with live demos and technical deep-dives">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fvishalpor7887back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="bg-background text-text-primary overflow-x-hidden">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-surface/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="hero_landing_zone.html" class="text-xl font-bold text-accent">
+                        <span class="text-text-primary">Penchala</span> Vishal
+                    </a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="hero_landing_zone.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Home</a>
+                        <a href="personal_brand_story.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">About</a>
+                        <a href="technical_expertise_hub.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Skills</a>
+                        <a href="project_portfolio_gallery.html" class="text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Projects</a>
+                        <a href="professional_journey_timeline.html" class="text-text-secondary hover:text-accent px-3 py-2 rounded-md text-sm font-medium transition-colors duration-300">Experience</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-text-secondary hover:text-accent p-2 rounded-md transition-colors duration-300">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-background/95 backdrop-blur-md border-t border-surface/20">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="hero_landing_zone.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">Home</a>
+                <a href="personal_brand_story.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">About</a>
+                <a href="technical_expertise_hub.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">Skills</a>
+                <a href="project_portfolio_gallery.html" class="text-accent block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="professional_journey_timeline.html" class="text-text-secondary hover:text-accent block px-3 py-2 rounded-md text-base font-medium transition-colors duration-300">Experience</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 bg-gradient-to-br from-background via-primary/50 to-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-6" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="text-4xl md:text-6xl font-bold font-poppins">
+                    <span class="text-text-primary">Project</span>
+                    <span class="text-gradient bg-gradient-to-r from-accent to-cyan-400 bg-clip-text text-transparent"> Portfolio</span>
+                </h1>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto leading-relaxed">
+                    Bridging AI innovation with cybersecurity excellence through real-world solutions. 
+                    Each project demonstrates problem-solving methodology and technical depth.
+                </p>
+                
+                <!-- Project Stats -->
+                <div class="flex flex-wrap justify-center gap-8 pt-8">
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="text-3xl font-bold text-accent" id="projects-count">0</div>
+                        <div class="text-text-secondary">Projects Completed</div>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-3xl font-bold text-accent" id="technologies-count">0</div>
+                        <div class="text-text-secondary">Technologies Used</div>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="text-3xl font-bold text-accent" id="commits-count">0</div>
+                        <div class="text-text-secondary">GitHub Commits</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-8 bg-primary/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-4" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                    </svg>
+                    All Projects
+                </button>
+                <button class="filter-btn" data-filter="ai">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                    </svg>
+                    AI & ML
+                </button>
+                <button class="filter-btn" data-filter="security">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                    </svg>
+                    Cybersecurity
+                </button>
+                <button class="filter-btn" data-filter="web">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                    Web Development
+                </button>
+                <button class="reset-filter" id="reset-filters">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                    </svg>
+                    Reset
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1: AI-Powered Threat Detection System -->
+                <div class="project-card" data-category="ai security" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card group cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+                        <div class="relative overflow-hidden rounded-t-lg">
+                            <img 
+                                src="https://images.unsplash.com/photo-1669643470668-19d6fb1d3f21" 
+                                alt="AI-powered cybersecurity dashboard showing threat detection analytics and real-time monitoring interface"
+                                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-accent/20 text-accent px-3 py-1 rounded-full text-sm font-medium backdrop-blur-md">AI + Security</span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors duration-300">
+                                    AI Threat Detection System
+                                </h3>
+                                <div class="flex space-x-2">
+                                    <a href="https://github.com/penchalavishal/ai-threat-detection" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <button class="demo-btn text-text-secondary hover:text-accent transition-colors duration-300" data-demo="threat-detection">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Machine learning-powered system that identifies and classifies cybersecurity threats in real-time. 
+                                Combines neural networks with behavioral analysis for 94% accuracy in threat detection.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">Scikit-learn</span>
+                                <span class="tech-tag">Flask</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4 border-t border-surface/30">
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                        Oct 2024
+                                    </span>
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        156 commits
+                                    </span>
+                                </div>
+                                <button class="view-details-btn text-accent hover:text-accent-400 text-sm font-medium transition-colors duration-300" data-project="threat-detection">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Secure Data Analytics Platform -->
+                <div class="project-card" data-category="ai security web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card group cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+                        <div class="relative overflow-hidden rounded-t-lg">
+                            <img 
+                                src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3" 
+                                alt="Data analytics dashboard with secure encryption visualization and privacy-focused data processing interface"
+                                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://images.pixabay.com/photo/2018/05/08/21/29/cyber-security-3384658_1280.jpg'; this.onerror=null;"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-success/20 text-success px-3 py-1 rounded-full text-sm font-medium backdrop-blur-md">Full Stack</span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors duration-300">
+                                    Secure Analytics Platform
+                                </h3>
+                                <div class="flex space-x-2">
+                                    <a href="https://github.com/penchalavishal/secure-analytics" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <button class="demo-btn text-text-secondary hover:text-accent transition-colors duration-300" data-demo="analytics-platform">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Privacy-first data analytics platform with end-to-end encryption and differential privacy. 
+                                Enables secure data insights while maintaining GDPR compliance and user anonymity.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4 border-t border-surface/30">
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                        Sep 2024
+                                    </span>
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        203 commits
+                                    </span>
+                                </div>
+                                <button class="view-details-btn text-accent hover:text-accent-400 text-sm font-medium transition-colors duration-300" data-project="analytics-platform">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Smart Authentication System -->
+                <div class="project-card" data-category="ai security" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card group cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+                        <div class="relative overflow-hidden rounded-t-lg">
+                            <img 
+                                src="https://images.unsplash.com/photo-1552825262-92f39d6876b2" 
+                                alt="Biometric authentication interface with facial recognition and fingerprint scanning technology"
+                                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-warning/20 text-warning px-3 py-1 rounded-full text-sm font-medium backdrop-blur-md">AI Security</span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors duration-300">
+                                    Smart Auth System
+                                </h3>
+                                <div class="flex space-x-2">
+                                    <a href="https://github.com/penchalavishal/smart-auth" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <button class="demo-btn text-text-secondary hover:text-accent transition-colors duration-300" data-demo="smart-auth">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Multi-factor authentication system using biometric data and behavioral analysis. 
+                                Combines facial recognition, voice patterns, and typing dynamics for enhanced security.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-tag">OpenCV</span>
+                                <span class="tech-tag">TensorFlow</span>
+                                <span class="tech-tag">FastAPI</span>
+                                <span class="tech-tag">Redis</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4 border-t border-surface/30">
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                        Aug 2024
+                                    </span>
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        89 commits
+                                    </span>
+                                </div>
+                                <button class="view-details-btn text-accent hover:text-accent-400 text-sm font-medium transition-colors duration-300" data-project="smart-auth">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Network Security Monitor -->
+                <div class="project-card" data-category="security web" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card group cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+                        <div class="relative overflow-hidden rounded-t-lg">
+                            <img 
+                                src="https://images.unsplash.com/photo-1557053198-a8c0fa8b6c12" 
+                                alt="Network security monitoring dashboard with real-time traffic analysis and intrusion detection visualization"
+                                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-error/20 text-error px-3 py-1 rounded-full text-sm font-medium backdrop-blur-md">Security</span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors duration-300">
+                                    Network Security Monitor
+                                </h3>
+                                <div class="flex space-x-2">
+                                    <a href="https://github.com/penchalavishal/network-monitor" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <button class="demo-btn text-text-secondary hover:text-accent transition-colors duration-300" data-demo="network-monitor">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Real-time network traffic analyzer with intrusion detection capabilities. 
+                                Monitors network patterns and alerts on suspicious activities with detailed forensic logs.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Wireshark</span>
+                                <span class="tech-tag">Elasticsearch</span>
+                                <span class="tech-tag">Kibana</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4 border-t border-surface/30">
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                        Jul 2024
+                                    </span>
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        134 commits
+                                    </span>
+                                </div>
+                                <button class="view-details-btn text-accent hover:text-accent-400 text-sm font-medium transition-colors duration-300" data-project="network-monitor">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: AI Code Reviewer -->
+                <div class="project-card" data-category="ai web" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card group cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+                        <div class="relative overflow-hidden rounded-t-lg">
+                            <img 
+                                src="https://images.unsplash.com/photo-1681511346350-6c665a364fa7" 
+                                alt="AI-powered code review interface showing automated analysis and security vulnerability detection"
+                                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://images.pixabay.com/photo/2016/11/30/20/58/programming-1873854_1280.png'; this.onerror=null;"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-cyan-400/20 text-cyan-400 px-3 py-1 rounded-full text-sm font-medium backdrop-blur-md">AI Tools</span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors duration-300">
+                                    AI Code Reviewer
+                                </h3>
+                                <div class="flex space-x-2">
+                                    <a href="https://github.com/penchalavishal/ai-code-reviewer" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <button class="demo-btn text-text-secondary hover:text-accent transition-colors duration-300" data-demo="code-reviewer">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Automated code review tool powered by machine learning. Detects security vulnerabilities, 
+                                code smells, and suggests improvements with detailed explanations and fix recommendations.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Transformers</span>
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4 border-t border-surface/30">
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                        Jun 2024
+                                    </span>
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        97 commits
+                                    </span>
+                                </div>
+                                <button class="view-details-btn text-accent hover:text-accent-400 text-sm font-medium transition-colors duration-300" data-project="code-reviewer">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Blockchain Security Audit -->
+                <div class="project-card" data-category="security web" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card group cursor-pointer transform transition-all duration-500 hover:scale-105 hover:shadow-2xl">
+                        <div class="relative overflow-hidden rounded-t-lg">
+                            <img 
+                                src="https://images.unsplash.com/photo-1611926069989-38b9925b1c1e" 
+                                alt="Blockchain security audit interface showing smart contract analysis and vulnerability assessment tools"
+                                class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-110"
+                                onerror="this.src='https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;"
+                            />
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm font-medium backdrop-blur-md">Blockchain</span>
+                            </div>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <div class="flex items-center justify-between">
+                                <h3 class="text-xl font-semibold text-text-primary group-hover:text-accent transition-colors duration-300">
+                                    Blockchain Security Audit
+                                </h3>
+                                <div class="flex space-x-2">
+                                    <a href="https://github.com/penchalavishal/blockchain-audit" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                                        </svg>
+                                    </a>
+                                    <button class="demo-btn text-text-secondary hover:text-accent transition-colors duration-300" data-demo="blockchain-audit">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <p class="text-text-secondary text-sm leading-relaxed">
+                                Comprehensive smart contract security auditing tool. Analyzes Solidity code for common vulnerabilities, 
+                                gas optimization issues, and provides detailed security reports with remediation suggestions.
+                            </p>
+                            
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-tag">Solidity</span>
+                                <span class="tech-tag">Web3.js</span>
+                                <span class="tech-tag">Hardhat</span>
+                                <span class="tech-tag">React</span>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4 border-t border-surface/30">
+                                <div class="flex items-center space-x-4 text-sm text-text-secondary">
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                        May 2024
+                                    </span>
+                                    <span class="flex items-center">
+                                        <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                        </svg>
+                                        76 commits
+                                    </span>
+                                </div>
+                                <button class="view-details-btn text-accent hover:text-accent-400 text-sm font-medium transition-colors duration-300" data-project="blockchain-audit">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-background/80 backdrop-blur-md">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-primary border border-surface rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="p-8">
+                    <!-- Modal Header -->
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 id="modal-title" class="text-2xl font-bold text-text-primary"></h2>
+                        <button id="close-modal" class="text-text-secondary hover:text-accent transition-colors duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <!-- Modal Content -->
+                    <div id="modal-content" class="space-y-6">
+                        <!-- Content will be dynamically loaded -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 bg-gradient-to-br from-primary/50 via-background to-primary/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="space-y-8" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold font-poppins">
+                    <span class="text-text-primary">Ready to</span>
+                    <span class="text-gradient bg-gradient-to-r from-accent to-cyan-400 bg-clip-text text-transparent"> Collaborate?</span>
+                </h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto leading-relaxed">
+                    Let's build the next generation of secure, intelligent systems together. 
+                    Explore my work and reach out for collaboration opportunities.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+                    <a href="https://github.com/penchalavishal" target="_blank" rel="noopener noreferrer" class="group relative px-8 py-4 bg-accent hover:bg-accent-600 text-white font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-accent/25">
+                        <span class="relative z-10 flex items-center justify-center">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+                            </svg>
+                            View GitHub Profile
+                        </span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-accent to-cyan-400 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </a>
+                    
+                    <a href="personal_brand_story.html" class="group relative px-8 py-4 bg-surface/20 backdrop-blur-md border border-surface/30 text-text-primary font-semibold rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-surface/25">
+                        <span class="relative z-10">Learn More About Me</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-surface/30 to-primary/30 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Animated counters
+        function animateCounter(element, target, duration = 2000) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            
+            function updateCounter() {
+                start += increment;
+                if (start < target) {
+                    element.textContent = Math.floor(start);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            }
+            updateCounter();
+        }
+
+        // Initialize counters when in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(document.getElementById('projects-count'), 6);
+                    animateCounter(document.getElementById('technologies-count'), 15);
+                    animateCounter(document.getElementById('commits-count'), 755);
+                    observer.unobserve(entry.target);
+                }
+            });
+        });
+
+        observer.observe(document.getElementById('projects-count'));
+
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const resetButton = document.getElementById('reset-filters');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.dataset.filter;
+                
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Filter projects
+                projectCards.forEach(card => {
+                    const categories = card.dataset.category.split(' ');
+                    if (filter === 'all' || categories.includes(filter)) {
+                        card.style.display = 'block';
+                        card.classList.add('animate-fade-in');
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        resetButton.addEventListener('click', () => {
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            filterButtons[0].classList.add('active'); // Activate "All Projects"
+            
+            projectCards.forEach(card => {
+                card.style.display = 'block';
+                card.classList.add('animate-fade-in');
+            });
+        });
+
+        // Project detail modal
+        const modal = document.getElementById('project-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalContent = document.getElementById('modal-content');
+        const closeModal = document.getElementById('close-modal');
+        const viewDetailsButtons = document.querySelectorAll('.view-details-btn');
+
+        const projectDetails = {
+            'threat-detection': {
+                title: 'AI-Powered Threat Detection System',
+                content: `
+                    <div class="space-y-6">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=2934&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="AI threat detection system architecture diagram" class="w-full h-64 object-cover rounded-lg">
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h3 class="text-lg font-semibold text-text-primary mb-3">Problem Statement</h3>
+                                <p class="text-text-secondary">Traditional cybersecurity systems rely on signature-based detection, making them vulnerable to zero-day attacks and advanced persistent threats. The challenge was to create an intelligent system that could identify unknown threats through behavioral analysis.</p>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-text-primary mb-3">Solution Approach</h3>
+                                <p class="text-text-secondary">Developed a hybrid machine learning model combining supervised learning for known threats and unsupervised anomaly detection for unknown patterns. The system processes network traffic in real-time and adapts to new threat vectors.</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary mb-3">Technical Architecture</h3>
+                            <ul class="text-text-secondary space-y-2">
+                                <li>• Data preprocessing pipeline using Apache Kafka for real-time stream processing</li>
+                                <li>• Feature extraction using statistical analysis and deep learning embeddings</li>
+                                <li>• Ensemble model combining Random Forest, SVM, and LSTM networks</li>
+                                <li>• Real-time dashboard built with Flask and WebSocket connections</li>
+                                <li>• Automated response system with configurable threat mitigation actions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="bg-surface/20 p-4 rounded-lg text-center">
+                                <div class="text-2xl font-bold text-accent">94%</div>
+                                <div class="text-text-secondary text-sm">Detection Accuracy</div>
+                            </div>
+                            <div class="bg-surface/20 p-4 rounded-lg text-center">
+                                <div class="text-2xl font-bold text-accent">0.3s</div>
+                                <div class="text-text-secondary text-sm">Response Time</div>
+                            </div>
+                            <div class="bg-surface/20 p-4 rounded-lg text-center">
+                                <div class="text-2xl font-bold text-accent">15%</div>
+                                <div class="text-text-secondary text-sm">False Positives</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/penchalavishal/ai-threat-detection" target="_blank" class="btn-primary">View Source Code</a>
+                            <button class="btn-secondary">Live Demo</button>
+                        </div>
+                    </div>
+                `
+            },
+            'analytics-platform': {
+                title: 'Secure Data Analytics Platform',
+                content: `
+                    <div class="space-y-6">
+                        <img src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Secure analytics platform dashboard interface" class="w-full h-64 object-cover rounded-lg">
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h3 class="text-lg font-semibold text-text-primary mb-3">Challenge</h3>
+                                <p class="text-text-secondary">Organizations need data insights while maintaining strict privacy compliance. Traditional analytics platforms expose sensitive data during processing, creating regulatory and security risks.</p>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-text-primary mb-3">Innovation</h3>
+                                <p class="text-text-secondary">Built a privacy-preserving analytics platform using differential privacy and homomorphic encryption, enabling secure computation on encrypted data without exposing individual records.</p>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-lg font-semibold text-text-primary mb-3">Key Features</h3>
+                            <ul class="text-text-secondary space-y-2">
+                                <li>• End-to-end encryption with client-side key management</li>
+                                <li>• Differential privacy mechanisms for statistical queries</li>
+                                <li>• GDPR-compliant data handling with automated consent management</li>
+                                <li>• Interactive dashboards with real-time encrypted computations</li>
+                                <li>• Multi-tenant architecture with role-based access control</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="bg-surface/20 p-4 rounded-lg text-center">
+                                <div class="text-2xl font-bold text-success">100%</div>
+                                <div class="text-text-secondary text-sm">GDPR Compliant</div>
+                            </div>
+                            <div class="bg-surface/20 p-4 rounded-lg text-center">
+                                <div class="text-2xl font-bold text-success">256-bit</div>
+                                <div class="text-text-secondary text-sm">AES Encryption</div>
+                            </div>
+                            <div class="bg-surface/20 p-4 rounded-lg text-center">
+                                <div class="text-2xl font-bold text-success">1M+</div>
+                                <div class="text-text-secondary text-sm">Records Processed</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/penchalavishal/secure-analytics" target="_blank" class="btn-primary">View Source Code</a>
+                            <button class="btn-secondary">Live Demo</button>
+                        </div>
+                    </div>
+                `
+            }
+        };
+
+        viewDetailsButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const project = button.dataset.project;
+                const details = projectDetails[project];
+                
+                if (details) {
+                    modalTitle.textContent = details.title;
+                    modalContent.innerHTML = details.content;
+                    modal.classList.remove('hidden');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+        });
+
+        closeModal.addEventListener('click', () => {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Demo button functionality
+        const demoButtons = document.querySelectorAll('.demo-btn');
+        demoButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                const demo = button.dataset.demo;
+                alert(`Demo for ${demo} would open here. This is a portfolio demonstration.`);
+            });
+        });
+
+        // Add CSS classes for animations
+        const style = document.createElement('style');
+        style.textContent = `
+            .filter-btn {
+                @apply px-4 py-2 bg-surface/20 text-text-secondary rounded-lg font-medium transition-all duration-300 hover:bg-accent hover:text-white flex items-center;
+            }
+            .filter-btn.active {
+                @apply bg-accent text-white;
+            }
+            .reset-filter {
+                @apply px-4 py-2 bg-error/20 text-error rounded-lg font-medium transition-all duration-300 hover:bg-error hover:text-white flex items-center;
+            }
+            .tech-tag {
+                @apply px-3 py-1 bg-accent/20 text-accent text-xs rounded-full font-medium;
+            }
+            .animate-fade-in {
+                animation: fadeIn 0.5s ease-out;
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
