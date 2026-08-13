@@ -14,6 +14,148 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
     
+    <style>
+        /* Certification cards - Professional Styling */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 100%;
+        }
+        @media (min-width: 768px) {
+            .cert-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2.5rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .cert-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2.5rem;
+            }
+        }
+        
+        .cert-card {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            padding: 2rem;
+            border-radius: 1rem;
+            background: linear-gradient(135deg, rgba(235, 217, 209, 0.4), rgba(235, 217, 209, 0.2));
+            border: 1px solid rgba(184, 124, 76, 0.15);
+            transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cert-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #B87C4C, #A8BBA3);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        
+        .cert-card:hover {
+            background: linear-gradient(135deg, rgba(235, 217, 209, 0.55), rgba(235, 217, 209, 0.35));
+            border-color: rgba(184, 124, 76, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(184, 124, 76, 0.12);
+        }
+        
+        .cert-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .cert-icon {
+            width: 4rem;
+            height: 4rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, rgba(184, 124, 76, 0.3), rgba(184, 124, 76, 0.1));
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(184, 124, 76, 0.2);
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .cert-card:hover .cert-icon {
+            background: linear-gradient(135deg, rgba(184, 124, 76, 0.4), rgba(184, 124, 76, 0.2));
+            border-color: rgba(184, 124, 76, 0.35);
+            transform: scale(1.08);
+        }
+        
+        .cert-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        
+        .cert-body h4 {
+            font-size: 1.125rem;
+            font-weight: 700;
+            line-height: 1.5;
+            margin: 0;
+            color: #2d2d2d;
+            letter-spacing: -0.01em;
+            transition: color 0.3s ease;
+        }
+        
+        .cert-card:hover .cert-body h4 {
+            color: #B87C4C;
+        }
+        
+        .cert-issuer {
+            font-size: 0.9rem;
+            color: #B87C4C;
+            margin: 0;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: color 0.3s ease;
+        }
+        
+        .cert-card:hover .cert-issuer {
+            color: #A8BBA3;
+        }
+        
+        .cert-status {
+            font-size: 0.8rem;
+            color: #2d2d2d;
+            margin: 0;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 0.4rem 0.8rem;
+            background-color: rgba(184, 124, 76, 0.15);
+            border-radius: 0.4rem;
+            display: inline-block;
+            width: fit-content;
+        }
+        
+        .cert-desc {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: #5a5a5a;
+            margin: 0.5rem 0 0 0;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+        
+        .cert-card:hover .cert-desc {
+            color: #4a4a4a;
+        }
+    </style>
+    
     <!-- Animation Libraries -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
@@ -357,65 +499,151 @@
     <section id="certifications" class="py-20 bg-background">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-3xl md:text-4xl font-bold font-poppins text-text-primary mb-4">Professional Certifications</h2>
-                <p class="text-lg text-text-secondary max-w-2xl mx-auto">Continuous learning and skill validation through industry-recognized certifications</p>
+                <h2 class="text-3xl md:text-4xl font-bold font-poppins text-text-primary mb-4" style="background: linear-gradient(135deg, #2d2d2d, #B87C4C); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Professional Certifications</h2>
+                <p class="text-lg text-text-secondary max-w-3xl mx-auto" style="font-weight: 500; letter-spacing: 0.3px;">Validated expertise across data analytics, AI/ML, and cloud technologies through industry-recognized certifications from leading technology organizations</p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Google AI Certification -->
-                <div class="certification-card bg-primary/80 backdrop-blur-md border border-surface/30 rounded-xl p-6 hover:border-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
-                    <div class="flex items-center mb-4">
-                        <img src="https://images.unsplash.com/photo-1674027215032-f0c4292318ee" 
-                             alt="Google AI certification badge with machine learning and artificial intelligence symbols"
-                             class="w-16 h-16 rounded-lg object-cover mr-4"
-                             onerror="this.src='https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
-                        <div>
-                            <h3 class="text-lg font-semibold text-text-primary">Google AI Essentials</h3>
-                            <p class="text-accent text-sm">Google</p>
-                        </div>
+            <div class="cert-grid">
+                <!-- 1. IBM Data Analyst Capstone Project -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
                     </div>
-                    <p class="text-text-secondary text-sm mb-4">Comprehensive understanding of AI fundamentals, machine learning concepts, and practical applications in real-world scenarios.</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-success text-sm font-medium">Completed 2024</span>
-                        <a href="javascript:void(0)" class="text-accent hover:text-cyan-400 text-sm font-medium transition-colors duration-300">Verify →</a>
+                    <div class="cert-body">
+                        <h4>IBM Data Analyst Capstone Project</h4>
+                        <p class="cert-issuer">IBM / Coursera</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Completed a practical data analytics capstone project involving data collection, analysis, visualization, and communicating business insights.</p>
                     </div>
                 </div>
 
-                <!-- Infosys Certification -->
-                <div class="certification-card bg-primary/80 backdrop-blur-md border border-surface/30 rounded-xl p-6 hover:border-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
-                    <div class="flex items-center mb-4">
-                        <img src="https://images.unsplash.com/photo-1667984436026-99b165e3672b" 
-                             alt="Infosys Springboard certification with digital technology and programming elements"
-                             class="w-16 h-16 rounded-lg object-cover mr-4"
-                             onerror="this.src='https://images.pixabay.com/photos/2016/11/30/20/58/programming-1873854_1280.png'; this.onerror=null;">
-                        <div>
-                            <h3 class="text-lg font-semibold text-text-primary">Springboard Program</h3>
-                            <p class="text-accent text-sm">Infosys</p>
-                        </div>
+                <!-- 2. Data Analysis with Python -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
                     </div>
-                    <p class="text-text-secondary text-sm mb-4">Advanced training in enterprise software development, agile methodologies, and industry best practices.</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-success text-sm font-medium">Completed 2024</span>
-                        <a href="javascript:void(0)" class="text-accent hover:text-cyan-400 text-sm font-medium transition-colors duration-300">Verify →</a>
+                    <div class="cert-body">
+                        <h4>Data Analysis with Python</h4>
+                        <p class="cert-issuer">IBM / Coursera</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Developed practical skills in analyzing, manipulating, and exploring datasets using Python for data analytics.</p>
                     </div>
                 </div>
 
-                <!-- Additional Certification -->
-                <div class="certification-card bg-primary/80 backdrop-blur-md border border-surface/30 rounded-xl p-6 hover:border-accent/50 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
-                    <div class="flex items-center mb-4">
-                        <img src="https://images.unsplash.com/photo-1654588827084-b6f27735ba7d" 
-                             alt="Cybersecurity certification badge with shield and lock security symbols"
-                             class="w-16 h-16 rounded-lg object-cover mr-4"
-                             onerror="this.src='https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
-                        <div>
-                            <h3 class="text-lg font-semibold text-text-primary">Cybersecurity Fundamentals</h3>
-                            <p class="text-accent text-sm">Industry Certification</p>
-                        </div>
+                <!-- 3. Python for Data Science, AI & Development -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
                     </div>
-                    <p class="text-text-secondary text-sm mb-4">Foundation in cybersecurity principles, threat analysis, and security framework implementation.</p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-warning text-sm font-medium">In Progress</span>
-                        <span class="text-text-secondary text-sm">Expected 2025</span>
+                    <div class="cert-body">
+                        <h4>Python for Data Science, AI &amp; Development</h4>
+                        <p class="cert-issuer">IBM / Coursera</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Built foundational skills in Python programming, data science workflows, and AI-oriented development.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Databases and SQL for Data Science with Python -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Databases and SQL for Data Science with Python</h4>
+                        <p class="cert-issuer">IBM / Coursera</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Developed practical skills in databases, SQL, and working with data using Python.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Data Visualization with Python -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Data Visualization with Python</h4>
+                        <p class="cert-issuer">IBM / Coursera</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Developed skills in creating and interpreting data visualizations using Python to communicate analytical insights.</p>
+                    </div>
+                </div>
+
+                <!-- 6. Data Analytics Essentials -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Data Analytics Essentials</h4>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Gained practical experience in the data analytics process, data preparation, statistical analysis, Excel, SQL, Tableau, and project presentation.</p>
+                    </div>
+                </div>
+
+                <!-- 7. Deloitte Data Analytics Job Simulation -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Deloitte Data Analytics Job Simulation</h4>
+                        <p class="cert-issuer">Deloitte / Forage</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Completed practical tasks involving data analysis and forensic technology in a simulated Deloitte work environment.</p>
+                    </div>
+                </div>
+
+                <!-- 8. Data Visualisation: Empowering Business with Effective Insights -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Data Visualisation: Empowering Business with Effective Insights</h4>
+                        <p class="cert-issuer">Tata / Forage</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Developed practical skills in framing business scenarios, selecting effective visualizations, creating visuals, and communicating analytical insights.</p>
+                    </div>
+                </div>
+
+                <!-- 9. Mastering Data with Machine Learning Internship -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="450">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Mastering Data with Machine Learning Internship</h4>
+                        <p class="cert-issuer">IBM SkillsBuild / CSRBOX</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Completed an internship focused on mastering data with machine learning through the IBM SkillsBuild program.</p>
+                    </div>
+                </div>
+
+                <!-- 10. Google Analytics for Beginners -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Google Analytics for Beginners</h4>
+                        <p class="cert-issuer">Google Analytics Academy</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Acquired skills in tracking website traffic, analyzing campaigns, and interpreting user behavior.</p>
+                    </div>
+                </div>
+
+                <!-- 11. Tutedude Data Analytics -->
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="550">
+                    <div class="cert-icon">
+                        <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Tutedude Data Analytics</h4>
+                        <p class="cert-issuer">Tutedude</p>
+                        <p class="cert-status">Status: Completed</p>
+                        <p class="cert-desc">Completed practical training in data analytics, building foundational skills for working with and analyzing data.</p>
                     </div>
                 </div>
             </div>

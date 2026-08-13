@@ -164,7 +164,7 @@ Blob Count: 5
 Blob Size Range: 150-350px
 Movement Speed: 0.5 pixels/frame
 Noise Scale: 0.0001 (very smooth)
-Blur Amount: 10px
+Blur Amount: 60px
 Colors: 3 (rotated per blob)
 Pulse Range: ±20px
 Update Rate: 60 FPS
